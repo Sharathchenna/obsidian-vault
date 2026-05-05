@@ -1,0 +1,12 @@
+# Obsidian system files
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/plugins/obsidian-git/
+.obsidian/cache
+.DS_Store
+*.tmp
+*.swp
+
+# Private / local only
+private/
